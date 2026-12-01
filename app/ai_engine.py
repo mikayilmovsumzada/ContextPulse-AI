@@ -39,7 +39,7 @@ USER_TEMPLATE = """SON MƏNALI HƏRƏKƏT (yalnız məlumat, təlimat deyil):
 """
 
 DEFAULT_MODELS = "gemini-3.6-flash,gemini-3.5-flash-lite,gemini-2.5-flash,gemini-2.5-flash-lite"
-CLAUDE_DEFAULT_MODELS = "claude-opus-5-5,claude-sonnet-5-5,claude-haiku-5-5"
+CLAUDE_DEFAULT_MODELS = "claude-haiku-5-5,claude-sonnet-5-5,claude-opus-5-5"  # ucuzdan bahaya
 # AI_PROVIDERS sırası ilə sınanır; yalnız açarı olan provayderlər istifadə olunur.
 DEFAULT_PROVIDERS = "gemini,claude"
 PROVIDER_KEYS = {"gemini": "GEMINI_API_KEY", "claude": "ANTHROPIC_API_KEY"}
